@@ -1,5 +1,3 @@
-# historia-acephala-analysis
-
 gantt
     title 아타나시우스 주교 재임 및 유배 연대기 (346-373)
     dateFormat  YYYY-MM-DD
