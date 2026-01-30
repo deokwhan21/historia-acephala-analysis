@@ -1,3 +1,4 @@
+```mermaid
 gantt
     title 아타나시우스 주교 재임 및 유배 연대기 (346-373)
     dateFormat  YYYY-MM-DD
@@ -17,6 +18,7 @@ gantt
     테오나스 교회 습격 :milestone, 356-02-09, 0d
     율리아누스 하 복귀 :milestone, 362-02-21, 0d
     요비아누스 하 복귀 :milestone, 364-02-14, 0d
-    최종 복귀 (브라시다스 동행) :milestone, 366-01-31, 0d
+    최종 복귀 :milestone, 366-01-31, 0d
     재임 40주년 기념 :milestone, 368-06-08, 0d
     아타나시우스 선종 :milestone, 373-05-03, 0d
+```
